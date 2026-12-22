@@ -25,3 +25,4 @@ const withMDX = nextMDX({
 });
 
 export default withMDX(nextConfig);
+basePath: process.env.GITHUB_ACTIONS ? "/portfolio" : "",
