@@ -34,14 +34,14 @@ export const metadata: Metadata = {
       "وب‌سایت شخصی و پروژه‌های مهدی، سازنده مستقل نرم‌افزار و بازی.",
     type: "website",
     locale: "fa_IR",
-    images: [{ url: "/images/og.png", width: 1200, height: 630, alt: "مهدی" }],
+    images: [{ url: "images/og.png", width: 1200, height: 630, alt: "مهدی" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "مهدی — سازنده مستقل نرم‌افزار و بازی",
     description:
       "وب‌سایت شخصی و پروژه‌های مهدی، سازنده مستقل نرم‌افزار و بازی.",
-    images: ["/images/og.png"],
+    images: ["images/og.png"],
   },
 };
 
