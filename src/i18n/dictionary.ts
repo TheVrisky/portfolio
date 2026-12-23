@@ -3,10 +3,10 @@ export type Theme = "light" | "dark";
 
 const en = {
   meta: {
-    name: "Haydar",
-    title: "Haydar — Independent Software & Game Creator",
+    name: "Mahdi",
+    title: "Mahdi — Independent Software & Game Creator",
     description:
-      "Haydar is an independent software and game creator with a background in computer engineering.",
+      "Mahdi is an independent software and game creator with a background in computer engineering.",
     role: "Independent Software & Game Creator",
     location: "",
   },
@@ -37,7 +37,7 @@ const en = {
     enShort: "EN",
   },
   home: {
-    heading: "Hi, I'm Haydar",
+    heading: "Hi, I'm Mahdi",
     intro1Before: "I'm an independent software and game creator. I build ",
     intro1Highlight: "software and games",
     intro1After: ", combining software engineering with creative problem-solving.",
@@ -48,12 +48,12 @@ const en = {
     workingOn: "Projects I've built",
     techStack: "Tools I work with",
     techStackRoles: {
-      nextjs: "Not listed",
-      react: "Android development",
-      typescript: "Programming language",
-      nodejs: "Server runtime",
+      nextjs: "Next.js development",
+      react: "Android application development",
+      typescript: "JavaScript and TypeScript development",
+      nodejs: "PHP and Laravel backend development",
       tailwind: "Not listed",
-      postgresql: "Database",
+      postgresql: "Python development",
       prisma: "Not listed",
       figma: "Not listed",
     },
@@ -61,7 +61,7 @@ const en = {
   about: {
     heading: "About me",
     paragraphs: [
-      "I'm Haydar, an independent software and game creator with a background in computer engineering. I work across software development and interactive experiences.",
+      "I'm Mahdi, an independent software and game creator with a background in computer engineering. I work across software development and interactive experiences.",
       "I approach projects by understanding the problem first, then choosing a practical technical direction and building toward a usable result.",
       "My work includes backend development, APIs, Android applications and game-related projects. I value maintainable code, practical architecture and reliable implementation.",
       "I also explore game design and interactive systems, with an interest in building complete experiences rather than isolated technical demonstrations.",
@@ -93,7 +93,7 @@ const en = {
   contact: {
     heading: "Contact",
     intro:
-      "For work or any question, fill in the form below or email me directly. I usually reply within one working day.",
+      "For collaboration or questions, contact me through GitHub.",
     emailLabel: "Email",
     email: "",
     namePlaceholder: "Your name",
@@ -102,18 +102,18 @@ const en = {
     submit: "Send",
     copy: "Copy",
     copied: "Copied!",
-    formNote: "This form opens your email app with the message pre-filled.",
+    formNote: "Email contact is not configured yet.",
   },
   resume: {
     heading: "Resume",
-    introBefore: "I'm Haydar, an independent software and game creator with a background in ",
+    introBefore: "I'm Mahdi, an independent software and game creator with a background in ",
     introHighlight: "computer engineering",
     introAfter: " and hands-on software development.",
     experienceHeading: "Work history",
     educationHeading: "Education",
   },
   footer: {
-    builtBy: "Built by Haydar",
+    builtBy: "Built by Mahdi",
   },
   notFound: {
     title: "Page not found",
@@ -126,10 +126,10 @@ export type Dictionary = typeof en;
 
 const fa: Dictionary = {
   meta: {
-    name: "حیدر",
-    title: "حیدر — سازنده مستقل نرم‌افزار و بازی",
+    name: "مهدی",
+    title: "مهدی — سازنده مستقل نرم‌افزار و بازی",
     description:
-      "حیدر، سازنده مستقل نرم‌افزار و بازی و دارای پیش‌زمینه مهندسی کامپیوتر.",
+      "مهدی، سازنده مستقل نرم‌افزار و بازی و دارای پیش‌زمینه مهندسی کامپیوتر.",
     role: "سازنده مستقل نرم‌افزار و بازی",
     location: "",
   },
@@ -160,8 +160,8 @@ const fa: Dictionary = {
     enShort: "EN",
   },
   home: {
-    heading: "سلام، من حیدرم",
-    intro1Before: "من حیدر هستم؛ سازنده مستقل نرم‌افزار و بازی. ",
+    heading: "سلام، من مهدیم",
+    intro1Before: "من مهدی هستم؛ سازنده مستقل نرم‌افزار و بازی. ",
     intro1Highlight: "نرم‌افزار و بازی",
     intro1After: " می‌سازم و به ترکیب مهندسی نرم‌افزار با حل خلاقانه مسئله علاقه دارم.",
     intro2Before: "حوزه فعالیت من شامل ",
@@ -170,12 +170,12 @@ const fa: Dictionary = {
     workingOn: "پروژه‌هایی که ساخته‌ام",
     techStack: "ابزارهایی که با آن‌ها کار می‌کنم",
     techStackRoles: {
-      nextjs: "در فهرست نیست",
-      react: "توسعه اندروید",
-      typescript: "زبان برنامه‌نویسی",
-      nodejs: "محیط اجرای سرور",
+      nextjs: "توسعه با Next.js",
+      react: "توسعه اپلیکیشن اندروید",
+      typescript: "توسعه JavaScript و TypeScript",
+      nodejs: "توسعه بک‌اند با PHP و Laravel",
       tailwind: "در فهرست نیست",
-      postgresql: "پایگاه داده",
+      postgresql: "برنامه‌نویسی Python",
       prisma: "در فهرست نیست",
       figma: "در فهرست نیست",
     },
@@ -183,7 +183,7 @@ const fa: Dictionary = {
   about: {
     heading: "درباره من",
     paragraphs: [
-      "من حیدر هستم؛ سازنده مستقل نرم‌افزار و بازی و دارای پیش‌زمینه مهندسی کامپیوتر. در حوزه‌های مختلف توسعه نرم‌افزار و تجربه‌های تعاملی فعالیت می‌کنم.",
+      "من مهدی هستم؛ سازنده مستقل نرم‌افزار و بازی و دارای پیش‌زمینه مهندسی کامپیوتر. در حوزه‌های مختلف توسعه نرم‌افزار و تجربه‌های تعاملی فعالیت می‌کنم.",
       "در شروع هر پروژه ابتدا مسئله را بررسی می‌کنم، سپس مسیر فنی عملی را انتخاب می‌کنم و آن را به یک نتیجه قابل استفاده تبدیل می‌کنم.",
       "بخشی از فعالیت من توسعه بک‌اند و API، ساخت اپلیکیشن‌های اندرویدی و پروژه‌های مرتبط با بازی است. به کد قابل نگهداری، معماری عملی و پیاده‌سازی قابل اتکا اهمیت می‌دهم.",
       "در کنار توسعه نرم‌افزار، طراحی بازی و سیستم‌های تعاملی را نیز دنبال می‌کنم و به ساخت تجربه‌های کامل علاقه‌مندم.",
@@ -215,7 +215,7 @@ const fa: Dictionary = {
   contact: {
     heading: "تماس",
     intro:
-      "برای همکاری یا هر سؤالی، فرم زیر را پر کن یا مستقیم ایمیل بزن. معمولاً تا یک روز کاری جواب می‌دهم.",
+      "برای همکاری یا پرسش، از طریق حساب GitHub با من در ارتباط باش.",
     emailLabel: "ایمیل",
     email: "",
     namePlaceholder: "نام تو",
@@ -224,18 +224,18 @@ const fa: Dictionary = {
     submit: "ارسال",
     copy: "کپی",
     copied: "کپی شد!",
-    formNote: "این فرم برنامه‌ی ایمیل تو را با متن آماده باز می‌کند.",
+    formNote: "راه ارتباط ایمیلی هنوز تنظیم نشده است.",
   },
   resume: {
     heading: "رزومه",
-    introBefore: "من حیدر هستم؛ سازنده مستقل نرم‌افزار و بازی با پیش‌زمینه ",
+    introBefore: "من مهدی هستم؛ سازنده مستقل نرم‌افزار و بازی با پیش‌زمینه ",
     introHighlight: "مهندسی کامپیوتر",
     introAfter: " و تجربه عملی در توسعه نرم‌افزار.",
     experienceHeading: "سابقه‌ی کاری",
     educationHeading: "تحصیلات",
   },
   footer: {
-    builtBy: "ساخته‌شده توسط حیدر",
+    builtBy: "ساخته‌شده توسط مهدی",
   },
   notFound: {
     title: "صفحه پیدا نشد",
