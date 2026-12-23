@@ -24,23 +24,23 @@ const calSans = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "حیدر — سازنده مستقل نرم‌افزار و بازی",
+  title: "مهدی — سازنده مستقل نرم‌افزار و بازی",
   description:
-    "حیدر، سازنده مستقل نرم‌افزار و بازی با پیش‌زمینه مهندسی کامپیوتر.",
-  metadataBase: new URL("https://github.com/TheVrisky"),
+    "مهدی، سازنده مستقل نرم‌افزار و بازی با پیش‌زمینه مهندسی کامپیوتر.",
+  metadataBase: new URL("https://thevrisky.github.io/portfolio/"),
   openGraph: {
-    title: "حیدر — سازنده مستقل نرم‌افزار و بازی",
+    title: "مهدی — سازنده مستقل نرم‌افزار و بازی",
     description:
-      "وب‌سایت شخصی و پروژه‌های حیدر، سازنده مستقل نرم‌افزار و بازی.",
+      "وب‌سایت شخصی و پروژه‌های مهدی، سازنده مستقل نرم‌افزار و بازی.",
     type: "website",
     locale: "fa_IR",
-    images: [{ url: "/images/og.png", width: 1200, height: 630, alt: "حیدر" }],
+    images: [{ url: "/images/og.png", width: 1200, height: 630, alt: "مهدی" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "حیدر — سازنده مستقل نرم‌افزار و بازی",
+    title: "مهدی — سازنده مستقل نرم‌افزار و بازی",
     description:
-      "وب‌سایت شخصی و پروژه‌های حیدر، سازنده مستقل نرم‌افزار و بازی.",
+      "وب‌سایت شخصی و پروژه‌های مهدی، سازنده مستقل نرم‌افزار و بازی.",
     images: ["/images/og.png"],
   },
 };
