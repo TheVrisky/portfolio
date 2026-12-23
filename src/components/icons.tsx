@@ -190,3 +190,33 @@ export const IconBrandFigma = (p: IconProps) => (
     <path d="M8 15h4v3a3 3 0 1 1 -4 -3z" />
   </Icon>
 );
+
+
+/* Technology marks used by the portfolio skill list. */
+export const IconBrandPhp = (p: IconProps) => (
+  <Icon {...p}>
+    <path d="M2.5 12c0-3.1 4.25-5.6 9.5-5.6s9.5 2.5 9.5 5.6-4.25 5.6-9.5 5.6-9.5-2.5-9.5-5.6Z" />
+    <path d="m7.2 14.8 1-5.6h2.3c1.2 0 1.8.7 1.6 1.8-.2 1.2-1 1.8-2.3 1.8H8.5m4.7 2 1-5.6h2.3c1.2 0 1.8.7 1.6 1.8-.2 1.2-1 1.8-2.3 1.8h-1.3" />
+  </Icon>
+);
+
+export const IconBrandAndroid = (p: IconProps) => (
+  <Icon {...p}>
+    <path d="M6 9a6 6 0 0 1 12 0H6Zm0 1h12v7a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2v-7Zm-3 1v4m18-4v4M9 4 7.5 2.5M15 4l1.5-1.5" />
+    <path d="M9 13h.01M15 13h.01" />
+  </Icon>
+);
+
+export const IconBrandPython = (p: IconProps) => (
+  <Icon {...p}>
+    <path d="M12 3c-4.2 0-4.2 1.8-4.2 4.2V10h7.1v1.5H6.7c-2.5 0-3.7 1.5-3.7 4s1.5 4.5 4 4.5h2v-3c0-2 1.5-3.5 3.5-3.5h3c2 0 3.5-1.5 3.5-3.5V7.2C19 4.8 17.2 3 14.8 3H12Z" />
+    <path d="M9.5 6.5h.01M14.5 17.5h.01" />
+  </Icon>
+);
+
+export const IconBrandJavascript = (p: IconProps) => (
+  <Icon {...p}>
+    <rect x="3" y="3" width="18" height="18" rx="2" fill="currentColor" stroke="none" />
+    <path d="M13.5 16.5c.4.7 1 1 1.8 1 .8 0 1.3-.4 1.3-1 0-.7-.5-.9-1.4-1.3l-.5-.2c-1.4-.6-2.3-1.3-2.3-2.8 0-1.4 1.1-2.5 2.8-2.5 1.2 0 2.1.4 2.7 1.5l-1.5 1c-.3-.6-.7-.8-1.2-.8s-.9.3-.9.8.3.8 1.1 1.1l.5.2c1.7.7 2.6 1.4 2.6 3 0 1.7-1.3 2.7-3.1 2.7-1.7 0-2.8-.8-3.4-1.9l1.5-.8ZM6 16.2c.3.5.6.9 1.3.9.6 0 1-.2 1-1.2v-6h1.9v6c0 2-1.2 2.9-2.8 2.9-1.5 0-2.4-.8-2.9-1.8L6 16.2Z" fill="#111827" stroke="none" />
+  </Icon>
+);
