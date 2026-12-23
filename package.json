@@ -1,9 +1,9 @@
 {
-  "name": "haydar-portfolio",
+  "name": "mahdi-portfolio",
   "version": "1.0.0",
   "private": true,
   "license": "MIT",
-  "description": "Personal portfolio of Haydar — Independent Software & Game Creator",
+  "description": "Personal portfolio of Mahdi — Independent Software & Game Creator",
   "engines": {
     "node": ">=20.9.0"
   },
