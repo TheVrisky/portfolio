@@ -2,9 +2,11 @@
 
 import type { ElementType } from "react";
 import {
-  IconBrandNodejs,
+  IconBrandAndroid,
+  IconBrandJavascript,
+  IconBrandPhp,
+  IconBrandPython,
   IconBrandTypescript,
-  IconDatabase,
 } from "./icons";
 import { Heading } from "./Heading";
 import { useI18n } from "@/i18n/context";
@@ -18,10 +20,10 @@ const tools: {
   icon: ElementType;
   tone: string;
 }[] = [
-  { key: "typescript", name: "JavaScript / TypeScript", icon: IconBrandTypescript, tone: "bg-blue-50 text-blue-600 dark:bg-blue-500/10 dark:text-blue-400" },
-  { key: "nodejs", name: "PHP / Laravel", icon: IconBrandNodejs, tone: "bg-indigo-50 text-indigo-600 dark:bg-indigo-500/10 dark:text-indigo-400" },
-  { key: "react", name: "Kotlin / Android", icon: IconDatabase, tone: "bg-emerald-50 text-emerald-600 dark:bg-emerald-500/10 dark:text-emerald-400" },
-  { key: "postgresql", name: "Python", icon: IconDatabase, tone: "bg-violet-50 text-violet-600 dark:bg-violet-500/10 dark:text-violet-400" },
+  { key: "typescript", name: "JavaScript / TypeScript", icon: IconBrandJavascript, tone: "bg-yellow-50 text-yellow-700 dark:bg-yellow-500/10 dark:text-yellow-300" },
+  { key: "nodejs", name: "PHP / Laravel", icon: IconBrandPhp, tone: "bg-indigo-50 text-indigo-600 dark:bg-indigo-500/10 dark:text-indigo-400" },
+  { key: "react", name: "Kotlin / Android", icon: IconBrandAndroid, tone: "bg-emerald-50 text-emerald-600 dark:bg-emerald-500/10 dark:text-emerald-400" },
+  { key: "postgresql", name: "Python", icon: IconBrandPython, tone: "bg-blue-50 text-blue-600 dark:bg-blue-500/10 dark:text-blue-400" },
 ];
 
 export const TechStack = () => {
@@ -44,9 +46,7 @@ export const TechStack = () => {
               key={tool.key}
               className="flex flex-col gap-2.5 rounded-xl border border-neutral-200/80 bg-white p-3.5 transition-colors hover:border-neutral-300 hover:bg-neutral-50 dark:border-neutral-800 dark:bg-neutral-900 dark:hover:border-neutral-700 dark:hover:bg-neutral-800/50 xl:flex-row xl:items-center xl:gap-3 xl:p-4"
             >
-              <span
-                className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-lg ${tool.tone}`}
-              >
+              <span className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-lg ${tool.tone}`}>
                 <Icon className="h-[18px] w-[18px]" aria-hidden="true" />
               </span>
               <span className="min-w-0">
