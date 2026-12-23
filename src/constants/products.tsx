@@ -26,8 +26,8 @@ export const products = [
         </div>
       ),
     },
-    thumbnail: "/images/projects/rahyar-1.svg",
-    images: ["/images/projects/rahyar-1.svg", "/images/projects/rahyar-2.svg"],
+    thumbnail: "/images/projects/irtax-overview.svg",
+    images: ["/images/projects/irtax-overview.svg", "/images/projects/irtax-exams.svg"],
     stack: ["Kotlin", "Android", "Laravel", "PHP"],
     slug: "irtax",
     content: (
