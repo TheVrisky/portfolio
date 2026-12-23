@@ -27,7 +27,7 @@ export const blogMetas: Record<BlogSlug, Record<Locale, BlogMeta>> = {
         "Practical habits for keeping React components small, clear and easy to change six months later.",
       image: "/images/blog/clean-code.svg",
       tags: ["Clean Code", "React"],
-      author: "Bahram Kiani",
+      author: "Unverified author",
     },
     fa: {
       date: "2026-09-14",
@@ -36,7 +36,7 @@ export const blogMetas: Record<BlogSlug, Record<Locale, BlogMeta>> = {
         "چند عادت عملی برای این‌که کامپوننت‌های React کوچک، روشن و شش ماه بعد هم قابل تغییر بمانند.",
       image: "/images/blog/clean-code.svg",
       tags: ["کد تمیز", "React"],
-      author: "بهرام کیانی",
+      author: "نویسنده تأییدنشده",
     },
   },
   "dark-mode-with-nextjs": {
@@ -47,7 +47,7 @@ export const blogMetas: Record<BlogSlug, Record<Locale, BlogMeta>> = {
         "How to persist a light or dark theme and apply it before the first paint so the page never jumps.",
       image: "/images/blog/dark-mode-with-nextjs.svg",
       tags: ["Tailwind CSS", "CSS", "Frontend"],
-      author: "Bahram Kiani",
+      author: "Unverified author",
     },
     fa: {
       date: "2026-06-22",
@@ -56,7 +56,7 @@ export const blogMetas: Record<BlogSlug, Record<Locale, BlogMeta>> = {
         "چطور انتخاب تم روشن یا تیره را ذخیره کنیم و پیش از اولین رنگ‌آمیزی اعمال کنیم تا صفحه نلرزد.",
       image: "/images/blog/dark-mode-with-nextjs.svg",
       tags: ["Tailwind CSS", "CSS", "فرانت‌اند"],
-      author: "بهرام کیانی",
+      author: "نویسنده تأییدنشده",
     },
   },
   "how-to-win-clients": {
@@ -67,7 +67,7 @@ export const blogMetas: Record<BlogSlug, Record<Locale, BlogMeta>> = {
         "A practical guide to showing your work, asking better questions and turning a first conversation into a real project.",
       image: "/images/blog/how-to-win-clients.svg",
       tags: ["Freelancing", "Client work"],
-      author: "Bahram Kiani",
+      author: "Unverified author",
     },
     fa: {
       date: "2026-03-08",
@@ -76,7 +76,7 @@ export const blogMetas: Record<BlogSlug, Record<Locale, BlogMeta>> = {
         "راهنمای عملی برای نشان دادن نمونه‌کار، پرسیدن سؤال‌های بهتر و تبدیل اولین گفت‌وگو به یک پروژه‌ی واقعی.",
       image: "/images/blog/how-to-win-clients.svg",
       tags: ["فریلنسری", "کار با مشتری"],
-      author: "بهرام کیانی",
+      author: "نویسنده تأییدنشده",
     },
   },
   "tailwindcss-tips-and-tricks": {
@@ -87,7 +87,7 @@ export const blogMetas: Record<BlogSlug, Record<Locale, BlogMeta>> = {
         "Small Tailwind CSS practices for spacing, responsive layouts and shared components that save time on real projects.",
       image: "/images/blog/tailwindcss-tips-and-tricks.svg",
       tags: ["Tailwind CSS", "CSS", "Frontend"],
-      author: "Bahram Kiani",
+      author: "Unverified author",
     },
     fa: {
       date: "2026-11-28",
@@ -96,7 +96,7 @@ export const blogMetas: Record<BlogSlug, Record<Locale, BlogMeta>> = {
         "چند عادت کوچک در Tailwind CSS برای فاصله‌ها، چیدمان واکنش‌گرا و کامپوننت‌های مشترک که در پروژه‌های واقعی وقت را کم می‌کنند.",
       image: "/images/blog/tailwindcss-tips-and-tricks.svg",
       tags: ["Tailwind CSS", "CSS", "فرانت‌اند"],
-      author: "بهرام کیانی",
+      author: "نویسنده تأییدنشده",
     },
   },
 };
