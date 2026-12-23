@@ -1,6 +1,5 @@
 "use client";
 
-import { Contact } from "@/components/Contact";
 import { Container } from "@/components/Container";
 import { Heading } from "@/components/Heading";
 import { Paragraph } from "@/components/Paragraph";
@@ -15,19 +14,16 @@ export function ContactPageContent() {
       </span>
       <Heading className="font-black">{t.contact.heading}</Heading>
       <Paragraph className="mt-4 max-w-2xl">{t.contact.intro}</Paragraph>
-      <Paragraph className="mt-3 max-w-2xl">
-        {t.contact.emailLabel}:{" "}
+      <Paragraph className="mt-5">
         <a
-          href={`mailto:${t.contact.email}`}
-          dir="ltr"
-          className="inline-block font-medium text-primary underline underline-offset-4"
+          href="https://github.com/TheVrisky"
+          target="_blank"
+          rel="noreferrer"
+          className="inline-flex items-center rounded-lg bg-neutral-900 px-5 py-3 text-sm font-bold text-white transition-colors hover:bg-neutral-700 dark:bg-neutral-100 dark:text-neutral-900 dark:hover:bg-neutral-300"
         >
-          {t.contact.email}
+          GitHub
         </a>
       </Paragraph>
-      <div className="mt-8">
-        <Contact />
-      </div>
     </Container>
   );
 }
